@@ -3,51 +3,39 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ברק ינקו | הזאב הכחול 🐺</title>
-<meta name="description" content="ברק ינקו — Founder of Blue Wolf. לבנות. ללמוד. להתפתח.">
+<title>&#x05D1;&#x05E8;&#x05E7; &#x05D9;&#x05E0;&#x05E7;&#x05D5; | &#x05D4;&#x05D6;&#x05D0;&#x05D1; &#x05D4;&#x05DB;&#x05D7;&#x05D5;&#x05DC; &#x1F43A;</title>
+<meta name="description" content="&#x05D1;&#x05E8;&#x05E7; &#x05D9;&#x05E0;&#x05E7;&#x05D5; &#x2013; Founder of Blue Wolf. &#x05DC;&#x05D1;&#x05E0;&#x05D5;&#x05EA;. &#x05DC;&#x05DC;&#x05DE;&#x05D5;&#x05D3;. &#x05DC;&#x05D4;&#x05EA;&#x05E4;&#x05EA;&#x05D7;.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#050d1a;--blue:#1a56db;--blue-light:#3b82f6;--blue-glow:#60a5fa;--text:#e8f0fe;--text-muted:#8ba3c7;--card-bg:rgba(26,86,219,0.08);--card-border:rgba(59,130,246,0.2);--card-hover:rgba(26,86,219,0.18)}
+:root{--bg:#050d1a;--blue:#1a5aff;--blue-glow:#0b4fe;--blue-light:#3082f6;--text:#e8f0fe;--text-muted:#8ba3c7;--card-bg:rgba(26,86,210,0.08);--card-border:rgba(50,130,246,0.2);--card-hover:rgba(26,86,210,0.18)}
 body{background:var(--bg);color:var(--text);font-family:'Heebo',sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px 60px;position:relative;overflow-x:hidden}
-body::before{content:'';position:fixed;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(ellipse at 20% 50%,rgba(26,86,219,0.12) 0%,transparent 50%),radial-gradient(ellipse at 80% 20%,rgba(59,130,246,0.08) 0%,transparent 50%);animation:bgShift 12s ease-in-out infinite alternate;pointer-events:none;z-index:0}
-@keyframes bgShift{0%{transform:translate(0,0)}100%{transform:translate(-3%,3%) scale(1.05)}}
-.stars{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0}
+body::before{content:'';position:fixed;top:0;left:0;width:200%;height:200%;background:radial-gradient(ellipse at 20% 50%,rgba(26,86,210,0.12) 0%,transparent 50%),radial-gradient(ellipse at 80% 20%,rgba(50,130,246,0.08) 0%,transparent 50%);animation:bgShift 12s ease-in-out infinite alternate;pointer-events:none;z-index:0}
+@keyframes bgShift{0%{transform:translate(0,0) scale(1.05)}100%{transform:translate(-3%,1%) scale(1.05)}}
+.stars{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;opacity:0.8;transform:scale(1.5)}
 .star{position:absolute;width:2px;height:2px;background:rgba(255,255,255,0.4);border-radius:50%;animation:twinkle var(--dur,4s) ease-in-out infinite alternate}
 @keyframes twinkle{0%{opacity:0.1}100%{opacity:0.8;transform:scale(1.5)}}
 .container{position:relative;z-index:1;width:100%;max-width:480px;display:flex;flex-direction:column;align-items:center;gap:8px}
-.logo{font-size:64px;line-height:1;animation:float 4s ease-in-out infinite;filter:drop-shadow(0 0 20px rgba(59,130,246,0.5));margin-bottom:4px}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.logo{float:85;font-size:85px;filter:drop-shadow(0 0 20px rgba(50,130,246,0.5));animation:float 4s ease-in-out infinite;margin-bottom:4px}
+@keyframes float{0%,100%{transform:translateY(0) translateY(-10px)}}
 .name{font-size:28px;font-weight:900;text-align:center;background:linear-gradient(135deg,#fff 0%,var(--blue-glow) 50%,var(--blue-light) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-top:8px}
-.brand{font-size:14px;font-weight:600;color:var(--blue-light);text-transform:uppercase;letter-spacing:3px;margin-top:2px}
-.tagline{font-size:16px;font-weight:300;color:var(--text-muted);text-align:center;margin:8px 0 20px;letter-spacing:1px}
+.brand{font-size:14px;line-height:1;animation:float 4s ease-in-out infinite;filter:drop-shadow(0 0 8px rgba(50,130,246,0.5))}
+.tagline{font-size:16px;font-weight:300;color:var(--text-muted);text-align:center;margin:8px 0 28px;letter-spacing:1px}
 .tagline span{color:var(--blue-glow);font-weight:600}
 .divider{width:100%;height:1px;background:linear-gradient(90deg,transparent,var(--blue-light),transparent);margin:8px 0 24px;opacity:.4}
-.section-label{font-size:10px;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:3px;align-self:flex-start;margin-bottom:4px;margin-top:8px}
-.links{width:100%;display:flex;flex-direction:column;gap:12px}
-.link-card{display:flex;align-items:center;gap:16px;padding:16px 22px;background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;text-decoration:none;color:var(--text);transition:all 0.3s cubic-bezier(0.4,0,0.2,1);position:relative;overflow:hidden;backdrop-filter:blur(10px)}
-.link-card::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.04),transparent);transition:left 0.5s}
+.section-title{font-size:11px;font-weight:600;color:var(--text-muted);text-align:center;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px;width:100%}
+.link-card{display:flex;align-items:center;gap:15px;padding:16px 22px;background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;text-decoration:none;color:var(--text);transition:all 0.3s cubic-bezier(0.4,0,0.2,1);position:relative;overflow:hidden;backdrop-filter:blur(10px);width:100%;margin-bottom:10px;animation:fadeUp 0.6s ease both}
+.link-card::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.05),transparent);transition:left 0.5s}
 .link-card:hover::before{left:100%}
-.link-card:hover{background:var(--card-hover);transform:translateY(-2px) scale(1.01);box-shadow:0 8px 30px rgba(59,130,246,0.2)}
-.link-icon{width:36px;text-align:center;flex-shrink:0}
-.link-icon svg{width:28px;height:28px}
-.link-info{flex:1}
-.link-title{font-size:16px;font-weight:700;color:var(--text);margin-bottom:2px}
-.link-sub{font-size:12px;color:var(--text-muted)}
-.link-arrow{color:var(--text-muted);font-size:18px;opacity:.5;transition:all 0.3s;flex-shrink:0}
-.link-card:hover .link-arrow{opacity:1;color:var(--blue-light);transform:translateX(-4px)}
-.card-yt:hover{border-color:#ff4444;box-shadow:0 8px 30px rgba(255,68,68,0.2)}
-.card-ig:hover{border-color:#e1306c;box-shadow:0 8px 30px rgba(225,48,108,0.2)}
-.card-tk:hover{border-color:#69c9d0;box-shadow:0 8px 30px rgba(105,201,208,0.2)}
-.card-li:hover{border-color:#0a66c2;box-shadow:0 8px 30px rgba(10,102,194,0.2)}
-.card-gh:hover{border-color:#8b949e;box-shadow:0 8px 30px rgba(139,148,158,0.2)}
-.footer{margin-top:40px;text-align:center;font-size:11px;color:var(--text-muted);opacity:.5;letter-spacing:1px}
-.container>*{animation:fadeUp 0.6s ease both}
-.container>*:nth-child(1){animation-delay:.05s}.container>*:nth-child(2){animation-delay:.1s}.container>*:nth-child(3){animation-delay:.15s}.container>*:nth-child(4){animation-delay:.2s}.container>*:nth-child(5){animation-delay:.25s}.container>*:nth-child(6){animation-delay:.3s}
-.links .link-card:nth-child(1){animation-delay:.35s}.links .link-card:nth-child(2){animation-delay:.42s}.links .link-card:nth-child(3){animation-delay:.49s}.links .link-card:nth-child(4){animation-delay:.56s}.links .link-card:nth-child(5){animation-delay:.63s}
+.link-card:hover{background:var(--card-hover);border-color:rgba(50,130,246,0.5);transform:translateY(-3px);box-shadow:0 12px 40px rgba(26,86,210,0.25)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:480px){.name{font-size:24px}.logo{font-size:54px}}
+.card-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.card-text{flex:1;text-align:right}
+.card-title{font-size:16px;font-weight:700;margin-bottom:2px}
+.card-sub{font-size:12px;color:var(--text-muted)}
+.card-arrow{opacity:0.5;font-size:18px;flex-shrink:0}
+.footer{margin-top:36px;font-size:12px;color:var(--text-muted);text-align:center;line-height:1.8;opacity:0.7}
 </style>
 </head>
 <body>
@@ -56,41 +44,132 @@ body::before{content:'';position:fixed;top:-50%;left:-50%;width:200%;height:200%
 <div class="logo">&#x1F43A;</div>
 <div class="name">&#x05D1;&#x05E8;&#x05E7; &#x05D9;&#x05E0;&#x05E7;&#x05D5; | &#x05D4;&#x05D6;&#x05D0;&#x05D1; &#x05D4;&#x05DB;&#x05D7;&#x05D5;&#x05DC;</div>
 <div class="brand">Blue Wolf Network</div>
-<div class="tagline"><span>&#x05DC;&#x05D1;&#x05E0;&#x05D5;&#x05EA;.</span> &#x05DC;&#x05DC;&#x05DE;&#x05D5;&#x05D3;. <span>&#x05DC;&#x05D4;&#x05EA;&#x05E4;&#x05EA;&#x05D7;.</span></div>
+<div class="tagline">&#x05DC;&#x05D1;&#x05E0;&#x05D5;&#x05EA;. &#x05DC;&#x05DC;&#x05DE;&#x05D5;&#x05D3;. <span>&#x05DC;&#x05D4;&#x05EA;&#x05E4;&#x05EA;&#x05D7;.</span></div>
 <div class="divider"></div>
-<div class="section-label">&#x1F517; &#x05D4;&#x05E8;&#x05E9;&#x05EA; &#x05E9;&#x05DC;&#x05D9;</div>
-<div class="links">
-<a class="link-card card-yt" href="https://www.youtube.com/@barakyanko" target="_blank" rel="noopener">
-<div class="link-icon"><svg viewBox="0 0 24 24"><path fill="#ff4444" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></div>
-<div class="link-info"><div class="link-title">YouTube &#x2014; &#x05D4;&#x05D6;&#x05D0;&#x05D1; &#x05D4;&#x05DB;&#x05D7;&#x05D5;&#x05DC;</div><div class="link-sub">LEARN &middot; BUILD &middot; BECOME | @barakyanko</div></div>
-<div class="link-arrow">&#x2190;</div>
-</a>
-<a class="link-card card-ig" href="https://www.instagram.com/barakyanko" target="_blank" rel="noopener">
-<div class="link-icon"><svg viewBox="0 0 24 24"><path fill="#e1306c" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></div>
-<div class="link-info"><div class="link-title">Instagram</div><div class="link-sub">&#x05EA;&#x05D5;&#x05DB;&#x05DF; &#x05D9;&#x05D5;&#x05DE;&#x05D9; | @barakyanko</div></div>
-<div class="link-arrow">&#x2190;</div>
-</a>
-<a class="link-card card-tk" href="https://www.tiktok.com/@barakyanko" target="_blank" rel="noopener">
-<div class="link-icon"><svg viewBox="0 0 24 24"><path fill="#69c9d0" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.27 8.27 0 0 0 4.84 1.55V6.79a4.85 4.85 0 0 1-1.07-.1z"/></svg></div>
-<div class="link-info"><div class="link-title">TikTok</div><div class="link-sub">&#x05E1;&#x05E8;&#x05D8;&#x05D5;&#x05E0;&#x05D9;&#x05DD; &#x05E7;&#x05E6;&#x05E8;&#x05D9;&#x05DD; | @barakyanko</div></div>
-<div class="link-arrow">&#x2190;</div>
-</a>
-<a class="link-card card-li" href="https://www.linkedin.com/in/barak-yanko" target="_blank" rel="noopener">
-<div class="link-icon"><svg viewBox="0 0 24 24"><path fill="#0a66c2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></div>
-<div class="link-info"><div class="link-title">LinkedIn</div><div class="link-sub">QA Engineer &amp; Builder | barak-yanko</div></div>
-<div class="link-arrow">&#x2190;</div>
-</a>
-<a class="link-card card-gh" href="https://github.com/Try2008" target="_blank" rel="noopener">
-<div class="link-icon"><svg viewBox="0 0 24 24"><path fill="#8b949e" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></div>
-<div class="link-info"><div class="link-title">GitHub</div><div class="link-sub">&#x05E7;&#x05D5;&#x05D3; &middot; &#x05E4;&#x05E8;&#x05D5;&#x05D9;&#x05E7;&#x05D8;&#x05D9;&#x05DD; &middot; Build series | Try2008</div></div>
-<div class="link-arrow">&#x2190;</div>
-</a>
+
+<div class="section-title">&#x05E8;&#x05E9;&#x05EA; &#x05D4;&#x05EA;&#x05D5;&#x05DB;&#x05DF;</div>
+
+<a href="https://www.youtube.com/@barakyanko" target="_blank" class="card" style="animation-delay:0.1s">
+<div class="link-card" style="animation-delay:0.1s">
+<div class="card-icon" style="background:rgba(255,0,0,0.15)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="#ff4444"><path d="M23.5 6.2s-.3-2-1.2-2.8c-1.1-1.2-2.4-1.2-3-1.3C16.8 2 12 2 12 2s-4.8 0-7.3.1c-.6.1-1.9.1-3 1.3C.8 4.2.5 6.2.5 6.2S.2 8.5.2 10.8v2.1c0 2.3.3 4.6.3 4.6s.3 2 1.2 2.8c1.1 1.2 2.6 1.1 3.3 1.2C7.2 21.7 12 21.8 12 21.8s4.8 0 7.3-.2c.6-.1 1.9-.1 3-1.3.9-.8 1.2-2.8 1.2-2.8s.3-2.3.3-4.6v-2.1C23.8 8.5 23.5 6.2 23.5 6.2zM9.7 15.5V8.4l8.1 3.6-8.1 3.5z"/></svg>
 </div>
-<div class="footer">&#x1F43A; Blue Wolf Network &middot; &#x05D1;&#x05E8;&#x05E7; &#x05D9;&#x05E0;&#x05E7;&#x05D5; &middot; 2025</div>
+<div class="card-text">
+<div class="card-title">YouTube</div>
+<div class="card-sub">&#x05D4;&#x05E2;&#x05E8;&#x05D5;&#x05E5; &#x05D4;&#x05E8;&#x05E9;&#x05DE;&#x05D9; &#x2013; &#x05E1;&#x05E8;&#x05D8;&#x05D5;&#x05E0;&#x05D9;&#x05DD;, &#x05E4;&#x05DC;&#x05D0;&#x05D9;&#x05DC;&#x05D9;&#x05E1;&#x05D8;&#x05D9;&#x05DD; &#x05D5;&#x05EA;&#x05D5;&#x05DB;&#x05DF;</div>
 </div>
+<div class="card-arrow">&#x2197;</div>
+</div>
+</a>
+
+<a href="https://www.instagram.com/barakyanko" target="_blank">
+<div class="link-card" style="animation-delay:0.2s">
+<div class="card-icon" style="background:rgba(228,64,95,0.15)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="#e4405f"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+</div>
+<div class="card-text">
+<div class="card-title">Instagram</div>
+<div class="card-sub">&#x05EA;&#x05DE;&#x05D5;&#x05E0;&#x05D5;&#x05EA;, &#x05E1;&#x05D9;&#x05E4;&#x05D5;&#x05E8;&#x05D9;&#x05DD; &#x05D5;&#x05E8;&#x05D9;&#x05DC;&#x05E1;</div>
+</div>
+<div class="card-arrow">&#x2197;</div>
+</div>
+</a>
+
+<a href="https://www.tiktok.com/@barakyanko" target="_blank">
+<div class="link-card" style="animation-delay:0.3s">
+<div class="card-icon" style="background:rgba(0,242,234,0.12)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="#00f2ea"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+</div>
+<div class="card-text">
+<div class="card-title">TikTok</div>
+<div class="card-sub">&#x05E1;&#x05E8;&#x05D8;&#x05D5;&#x05E0;&#x05D9;&#x05DD; &#x05E7;&#x05E6;&#x05E8;&#x05D9;&#x05DD; &#x05D5;&#x05EA;&#x05D5;&#x05DB;&#x05DF; &#x05D9;&#x05D5;&#x05DE;&#x05D9;&#x05D5;&#x05DE;&#x05D9;</div>
+</div>
+<div class="card-arrow">&#x2197;</div>
+</div>
+</a>
+
+<a href="https://www.linkedin.com/in/barak-yanko" target="_blank">
+<div class="link-card" style="animation-delay:0.4s">
+<div class="card-icon" style="background:rgba(10,102,194,0.15)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="#0a66c2"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+</div>
+<div class="card-text">
+<div class="card-title">LinkedIn</div>
+<div class="card-sub">&#x05E4;&#x05E8;&#x05D5;&#x05E4;&#x05D9;&#x05DC; &#x05DE;&#x05E7;&#x05E6;&#x05D5;&#x05E2;&#x05D9; &#x05D5;&#x05E7;&#x05E9;&#x05E8; &#x05E2;&#x05E1;&#x05E7;&#x05D9;</div>
+</div>
+<div class="card-arrow">&#x2197;</div>
+</div>
+</a>
+
+<a href="https://github.com/Try2008" target="_blank">
+<div class="link-card" style="animation-delay:0.5s">
+<div class="card-icon" style="background:rgba(180,180,180,0.12)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="#c9d1d9"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+</div>
+<div class="card-text">
+<div class="card-title">GitHub</div>
+<div class="card-sub">&#x05E7;&#x05D5;&#x05D3;, &#x05E4;&#x05E8;&#x05D5;&#x05D9;&#x05E7;&#x05D8;&#x05D9;&#x05DD; &#x05D5;&#x05DB;&#x05DC;&#x05D9;&#x05DD;</div>
+</div>
+<div class="card-arrow">&#x2197;</div>
+</div>
+</a>
+
+<div class="divider" style="margin-top:14px"></div>
+<div class="section-title">&#x05E4;&#x05DC;&#x05D8;&#x05E4;&#x05D5;&#x05E8;&#x05DE;&#x05D5;&#x05EA; &#x05E0;&#x05D5;&#x05E1;&#x05E4;&#x05D5;&#x05EA;</div>
+
+<a href="https://www.xplace.com/il/u/try2007" target="_blank">
+<div class="link-card" style="animation-delay:0.6s">
+<div class="card-icon" style="background:rgba(255,165,0,0.12)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="#ffaa00"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3l4 4h-3v6h-2V9H8l4-4z"/></svg>
+</div>
+<div class="card-text">
+<div class="card-title">XPlace</div>
+<div class="card-sub">&#x05E4;&#x05E8;&#x05D5;&#x05E4;&#x05D9;&#x05DC; &#x05E4;&#x05E8;&#x05D9;&#x05DC;&#x05E0;&#x05E1;&#x05E8; &#x2013; QA &amp; Full Stack Dev</div>
+</div>
+<div class="card-arrow">&#x2197;</div>
+</div>
+</a>
+
+<a href="https://habura.co.il/author/42850419c70c09d9b88708c0075ad388/" target="_blank">
+<div class="link-card" style="animation-delay:0.7s">
+<div class="card-icon" style="background:rgba(220,38,38,0.12)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="#dc2626"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+</div>
+<div class="card-text">
+<div class="card-title">&#x05D7;&#x05D1;&#x05D5;&#x05E8;&#x05D4;</div>
+<div class="card-sub">&#x05DE;&#x05D0;&#x05DE;&#x05E8;&#x05D9;&#x05DD; &#x05D5;&#x05EA;&#x05DB;&#x05E0;&#x05D9;&#x05DD; &#x05E9;&#x05DB;&#x05EA;&#x05D1;&#x05EA;&#x05D9;</div>
+</div>
+<div class="card-arrow">&#x2197;</div>
+</div>
+</a>
+
+<a href="https://www.askp.co.il/users/49359" target="_blank">
+<div class="link-card" style="animation-delay:0.8s">
+<div class="card-icon" style="background:rgba(99,102,241,0.15)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="#6366f1"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg>
+</div>
+<div class="card-text">
+<div class="card-title">AskPeople</div>
+<div class="card-sub">&#x05E9;&#x05D0;&#x05DC;&#x05D5;&#x05EA;, &#x05E2;&#x05E6;&#x05D5;&#x05EA; &#x05D5;&#x05EA;&#x05D5;&#x05D1;&#x05E0;&#x05D5;&#x05EA;</div>
+</div>
+<div class="card-arrow">&#x2197;</div>
+</div>
+</a>
+
+<div class="footer">
+&#x1F43A; Blue Wolf Network &middot; &#x05D1;&#x05E8;&#x05E7; &#x05D9;&#x05E0;&#x05E7;&#x05D5; &middot; 2025<br>
+&#x05DC;&#x05D1;&#x05E0;&#x05D5;&#x05EA;. &#x05DC;&#x05DC;&#x05DE;&#x05D5;&#x05D3;. &#x05DC;&#x05D4;&#x05EA;&#x05E4;&#x05EA;&#x05D7;.
+</div>
+</div>
+
 <script>
 const s=document.getElementById('stars');
-for(let i=0;i<80;i++){const d=document.createElement('div');d.className='star';d.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;--dur:'+(2+Math.random()*5)+'s;animation-delay:'+Math.random()*5+'s;opacity:'+(0.2+Math.random()*0.5)+';';s.appendChild(d);}
+for(let i=0;i<120;i++){
+  const d=document.createElement('div');
+  d.className='star';
+  d.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;--dur:'+(2+Math.random()*5)+'s;animation-delay:'+(-Math.random()*5)+'s';
+  s.appendChild(d);
+}
 </script>
 </body>
   </html>
